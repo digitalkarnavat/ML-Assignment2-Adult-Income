@@ -56,7 +56,7 @@ def load_training_metrics():
         return json.load(f)
 
 
-st.title("\u200d💼 Adult Income Classification — Model Demo")
+st.title("\u200d Adult Income Classification — Model Demo")
 st.caption(
     "BITS Pilani M.Tech (AIML/DSE) — Machine Learning Assignment 2 | "
     "Ayush Anil Karnavat | 2025DA04045"
@@ -83,11 +83,11 @@ with st.sidebar:
         "Use the provided `test_data.csv` from the repo if you don't have your own file."
     )
 
-tab1, tab2 = st.tabs(["📊 Evaluate on Uploaded Data", "🏆 Training-time Model Comparison"])
+tab1, tab2 = st.tabs([" Evaluate on Uploaded Data", " Training-time Model Comparison"])
 
 with tab1:
     if uploaded_file is None:
-        st.info("👈 Upload a CSV file (e.g. `test_data.csv` from the repo) to evaluate the selected model.")
+        st.info(" Upload a CSV file (e.g. `test_data.csv` from the repo) to evaluate the selected model.")
     else:
         try:
             df = pd.read_csv(uploaded_file)
@@ -115,7 +115,7 @@ with tab1:
                     "MCC": matthews_corrcoef(y_true, y_pred),
                 }
 
-                st.subheader(f"📈 Evaluation Metrics — {model_name}")
+                st.subheader(f" Evaluation Metrics — {model_name}")
                 cols = st.columns(6)
                 for col, (k, v) in zip(cols, metrics.items()):
                     col.metric(k, f"{v:.4f}")
