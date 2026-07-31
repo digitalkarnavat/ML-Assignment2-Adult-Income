@@ -60,9 +60,9 @@ is wrapped inside a single `sklearn` `Pipeline` per model, so the saved
 
 ## c. GitHub Repository Link
 
-> ⚠️ **TO DO (Ayush):** Replace with your actual repository link after pushing.
+> 
 
-`https://github.com/<your-username>/<your-repo-name>`
+`[https://github.com/<your-username>/<your-repo-name>](https://github.com/digitalkarnavat/ML-Assignment2-Adult-Income)`
 
 ---
 
@@ -136,6 +136,6 @@ to see live metrics, a confusion matrix, and a classification report.
 
 ## Live App
 
-> ⚠️ **TO DO (Ayush):** Add your Streamlit Community Cloud link here after deployment.
+> 
 
-`https://<your-app-name>.streamlit.app`
+`[https://<your-app-name>.streamlit.app](https://ml-assignment2-adult-income-uavrvc2jtbz3p5yuxmp2t6.streamlit.app/)`
