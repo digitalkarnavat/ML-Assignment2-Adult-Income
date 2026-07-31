@@ -56,7 +56,7 @@ def load_training_metrics():
         return json.load(f)
 
 
-st.title("🧑\u200d💼 Adult Income Classification — Model Demo")
+st.title("\u200d💼 Adult Income Classification — Model Demo")
 st.caption(
     "BITS Pilani M.Tech (AIML/DSE) — Machine Learning Assignment 2 | "
     "Ayush Anil Karnavat | 2025DA04045"
