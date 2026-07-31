@@ -71,7 +71,7 @@ to predict whether a person's income exceeds **$50K/year**.
 )
 
 with st.sidebar:
-    st.header("⚙️ Controls")
+    st.header(" Controls")
     model_name = st.selectbox("Select a model", list(MODEL_FILES.keys()))
     uploaded_file = st.file_uploader("Upload test data (CSV)", type=["csv"])
     st.markdown("---")
