@@ -62,7 +62,7 @@ is wrapped inside a single `sklearn` `Pipeline` per model, so the saved
 
 > 
 
-`[https://github.com/<your-username>/<your-repo-name>](https://github.com/digitalkarnavat/ML-Assignment2-Adult-Income)`
+`https://github.com/digitalkarnavat/ML-Assignment2-Adult-Income`
 
 ---
 
@@ -138,4 +138,4 @@ to see live metrics, a confusion matrix, and a classification report.
 
 > 
 
-`[https://<your-app-name>.streamlit.app](https://ml-assignment2-adult-income-uavrvc2jtbz3p5yuxmp2t6.streamlit.app/)`
+`https://ml-assignment2-adult-income-uavrvc2jtbz3p5yuxmp2t6.streamlit.app/#adult-income-classification-model-demo`
